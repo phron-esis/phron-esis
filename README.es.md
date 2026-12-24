@@ -2,7 +2,6 @@
 
 # Hola, soy Jordan 👋
 
-### Científico de datos con experiencia en operaciones
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Cient%C3%ADfico+de+datos;Machine+Learning+y+anal%C3%ADtica+de+datos;Hacer+las+cosas+bien%2C+con+impacto+real" alt="Científico de datos con experiencia en operaciones" />
 
