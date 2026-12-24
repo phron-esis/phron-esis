@@ -28,7 +28,7 @@ I'm a data scientist with a background in Industrial Management and applied AI. 
 **Natural Language Processing and LLMs:** applying deep learning to understand human language; large language models to interpret results.
 
  
-> **My philosophy:** if something is worth doing, it's worth doing well. I don't like doing things just to tick a box; I want the work to make a difference and deliver a real result.
+> _**My philosophy:** if something is worth doing, it's worth doing well. I don't like doing things just to tick a box; I want the work to make a difference and deliver a real result._
  
 ---
  
