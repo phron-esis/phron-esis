@@ -1,55 +1,57 @@
 <div align="center">
- 
-# Hi, I'm Jordan 👋
- 
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Data+Scientist;Machine+Learning+and+Data+Analytics;Doing+things+well%2C+with+real+impact" alt="Data Scientist with an operations background" />
- 
-English & Spanish
- 
-**English** | [Leer en español](https://github.com/phron-esis/phron-esis/blob/main/README.es.md)
- 
+
+# Hola, soy Jordan 👋
+
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Cient%C3%ADfico+de+datos;Machine+Learning+y+anal%C3%ADtica+de+datos;Hacer+las+cosas+bien%2C+con+impacto+real" alt="Científico de datos con experiencia en operaciones" />
+
+Español e inglés
+
+[Read in English](https://github.com/phron-esis/phron-esis/blob/main/README.en.md) | **Español**
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/palaciosjordan)
- 
+
 </div>
- 
+
 ---
- 
-## About Me
- 
-I'm a data scientist with a background in Industrial Management and applied AI. I'm passionate about turning data into decisions that create value in any industry. My main areas of work are:
 
-**Data Analysis:** turning data into clear information for decision-making.
+## Acerca de mí
 
-**Predictive Modelling:** building machine learning models to anticipate behaviour, such as customer churn.
+Soy científico de datos con formación en Administración Industrial e inteligencia artificial aplicada. Me apasiona convertir datos en decisiones que generen valor en cualquier industria. Mis principales áreas de trabajo son:
 
-**Data Engineering and Automation:** integrating different sources and automating processes to improve efficiency.
+**Análisis de datos:** transformo datos en información clara para tomar decisiones.
 
-**Natural Language Processing and LLMs:** applying deep learning to understand human language; large language models to interpret results.
+**Modelos predictivos:** desarrollo modelos de machine learning para anticipar comportamientos, como la fuga de clientes.
 
- 
-> _**My philosophy:** if something is worth doing, it's worth doing well. I don't like doing things just to tick a box; I want the work to make a difference and deliver a real result._
- 
+**Ingeniería y automatización de datos:** integro distintas fuentes y automatizo procesos para ganar eficiencia.
+
+**Procesamiento de lenguaje natural y LLMs:** aplico deep learning para entender el lenguaje humano y uso large language models para interpretar resultados.
+
+> _**Mi filosofía:** Creo en el trabajo con propósito; no hago las cosas solo por cumplir, sino para generar resultados reales y medibles._
+
 ---
- 
-## How I Work
- 
-- **I look for what can be better.** I turn manual tasks into efficient workflows. I have reduced report generation from 30-40 minutes to 2-3 minutes.
-- **I listen to the operation.** I analyse operational data to find opportunities. I have contributed improvements that cut process turnaround time by 12%.
-- **I check before I conclude.** I validate data and compare against baselines before drawing conclusions, so decisions rest on solid ground.
-- **I explain it clearly.** I translate technical findings into clear information through presentations and reports for non-technical audiences and leadership.
- 
+
+## Cómo trabajo
+
+- **Escucho a la operación:** analizo datos operativos para encontrar oportunidades. He aportado mejoras que redujeron en 12% los tiempos de un procedimiento logístico.
+
+- **Busco qué se puede mejorar:** convierto tareas manuales en flujos eficientes. He reducido la generación de reportes de 30-40 minutos a 2-3 minutos.
+
+- **Calidad y confiabilidad:** valido los datos y comparo contra líneas base antes de concluir, para que las decisiones tengan un sustento sólido.
+
+- **Lo explico con claridad:** traduzco hallazgos técnicos en información clara, mediante presentaciones y reportes para audiencias no técnicas y la dirección.
+
 ---
- 
-## Currently Sharpening
- 
-- 🤖 **Transformers for NLP:** working toward a model that beats my LSTM baseline on product reviews.
-- ⚙️ **From model to product:** serving models through APIs so people can actually use them.
- 
+
+## En qué estoy entrenando
+
+- 🤖 **Transformers para PLN:** trabajo en un modelo que supere mi línea base LSTM con reseñas de productos.
+- ⚙️ **Del modelo al producto:** servir modelos mediante APIs para que las personas puedan usarlos.
+
 ---
- 
-## My Toolbox
- 
+
+## Mis herramientas
+
 <div align="center">
 <table>
   <tr>
@@ -67,21 +69,21 @@ I'm a data scientist with a background in Industrial Management and applied AI. 
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /><br>Git</td>
   </tr>
 </table>
- 
+
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)
- 
+
 </div>
- 
+
 ---
- 
-## Education
- 
-- **Applied A.I. Solutions Development**, Postgraduate Certificate, George Brown Polytechnic (2026)
-- **Programming for Data Analytics**, Associate Degree, SENA (2025)
-- **Industrial Management**, Bachelor's Degree, University of Cartagena (2021)
- 
+
+## Formación
+
+- **Desarrollo de Soluciones de I.A. Aplicada**, especialización, George Brown Polytechnic (2026)
+- **Programación para Análisis de Datos**, técnico, SENA (2025)
+- **Administración Industrial**, pregrado, Universidad de Cartagena (2021)
+
 ---
- 
-## Beyond the Code
- 
-💻 Technology · ⚽ Sports · 🎵 Music · 👨‍👩‍👧 Family time · 🎬 Cinema · ✈️ Travel
+
+## Más allá del código
+
+💻 Tecnología · ⚽ Deportes · 🎵 Música · 👨‍👩‍👧 Tiempo en familia · 🎬 Cine · ✈️ Viajar
