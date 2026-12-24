@@ -33,10 +33,13 @@ Soy científico de datos con formación en Administración Industrial e intelige
 
 ## Cómo trabajo
 
-- **Busco qué se puede mejorar.** Convertí una tarea manual de reportes de 30 a 40 minutos en un proceso en Python que tarda de 2 a 3 minutos.
-- **Escucho a la operación.** Trabajando con datos y equipos de bodega, aporté dos mejoras que redujeron en 12% el tiempo de despacho de pedidos.
-- **Verifico antes de concluir.** Primero van los controles de calidad y las líneas base honestas; después, el resultado.
-- **Lo explico con claridad.** He presentado hallazgos semanales a la dirección y construido tableros para audiencias no técnicas.
+- **Escucho a la operación:** analizo datos operativos para encontrar oportunidades. He aportado mejoras que redujeron en 12% los tiempos de un procedimiento logístico.
+
+- **Busco qué se puede mejorar:** convierto tareas manuales en flujos eficientes. He reducido la generación de reportes de 30-40 minutos a 2-3 minutos.
+
+- **Calidad y confiabilidad:** valido los datos y comparo contra líneas base antes de concluir, para que las decisiones tengan un sustento sólido.
+
+- **Lo explico con claridad:** traduzco hallazgos técnicos en información clara, mediante presentaciones y reportes para audiencias no técnicas y la dirección.
 
 ---
 
