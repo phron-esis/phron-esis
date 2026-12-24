@@ -75,7 +75,7 @@ Soy científico de datos con formación en Administración Industrial e intelige
 
 ## Formación
 
-- **Soluciones de I.A. Aplicada**, certificado de posgrado, George Brown Polytechnic (2026)
+- **Desarrollo de Soluciones de I.A. Aplicada**, especialización, George Brown Polytechnic (2026)
 - **Programación para Análisis de Datos**, técnico, SENA (2025)
 - **Administración Industrial**, pregrado, Universidad de Cartagena (2021)
 
