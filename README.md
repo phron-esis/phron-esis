@@ -1,6 +1,6 @@
 <div align="center">
  
-# Hi, I'm Jordan Palacios 👋
+# Hi, I'm Jordan 👋
  
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Data+Scientist;Machine+Learning+and+Data+Analytics;Doing+things+well%2C+with+real+impact" alt="Data Scientist with an operations background" />
