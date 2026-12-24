@@ -34,10 +34,10 @@ I'm a data scientist with a background in Industrial Management and applied AI. 
  
 ## How I Work
  
-- **I look for what can be better.** I turned a 30–40 minute manual reporting task into a Python process that runs in 2–3 minutes.
-- **I listen to the operation.** Working with warehouse data and teams, I contributed two improvements that cut order fulfillment time by 12%.
-- **I check before I conclude.** Quality checks and honest baselines come before the headline result.
-- **I explain it clearly.** I have presented weekly findings to senior leadership and built dashboards for non-technical audiences.
+- **I look for what can be better.** I turn manual tasks into efficient workflows. I have reduced report generation from 30-40 minutes to 2-3 minutes.
+- **I listen to the operation.** I analyse operational data to find opportunities. I have contributed improvements that cut process turnaround time by 12%.
+- **I check before I conclude.** I validate data and compare against baselines before drawing conclusions, so decisions rest on solid ground.
+- **I explain it clearly.** I translate technical findings into clear information through presentations and reports for non-technical audiences and leadership.
  
 ---
  
