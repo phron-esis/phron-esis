@@ -84,6 +84,6 @@ Soy científico de datos con formación en Administración Industrial e intelige
 
 ---
 
-## Más allá del código
+## Hobbies
 
 💻 Tecnología · ⚽ Deportes · 🎵 Música · 👨‍👩‍👧 Tiempo en familia · 🎬 Cine · ✈️ Viajar
