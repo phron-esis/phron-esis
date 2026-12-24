@@ -43,7 +43,7 @@ Soy científico de datos con formación en Administración Industrial e intelige
 
 ---
 
-## En qué me estoy perfeccionando
+## En qué estoy entrenando
 
 - 🤖 **Transformers para PLN:** trabajo en un modelo que supere mi línea base LSTM con reseñas de productos.
 - ⚙️ **Del modelo al producto:** servir modelos mediante APIs para que las personas puedan usarlos.
